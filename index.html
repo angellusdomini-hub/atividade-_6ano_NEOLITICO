@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agricultura, Sedentarização e Primeiras Cidades</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f6ef;
+      color: #263238;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #31572c, #4f772d, #90a955);
+      color: white;
+      padding: 48px 20px;
+      text-align: center;
+      border-bottom: 8px solid #f2c94c;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    main {
+      width: min(1100px, 94%);
+      margin: 30px auto;
+    }
+
+    .card {
+      background: white;
+      margin-bottom: 24px;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+      border-left: 8px solid #4f772d;
+    }
+
+    h2 {
+      color: #31572c;
+      margin-bottom: 14px;
+      font-size: 1.7rem;
+    }
+
+    h3 {
+      color: #4f772d;
+      margin-top: 18px;
+      margin-bottom: 8px;
+      font-size: 1.25rem;
+    }
+
+    p {
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+
+    ul {
+      margin: 12px 0 12px 25px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .destaque {
+      background: #fff8d6;
+      border-left: 6px solid #f2c94c;
+      padding: 16px;
+      border-radius: 12px;
+      margin: 18px 0;
+      font-weight: bold;
+    }
+
+    .conceitos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .conceito {
+      background: #eef6e8;
+      border: 1px solid #cfe3c0;
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .conceito strong {
+      display: block;
+      color: #31572c;
+      margin-bottom: 6px;
+    }
+
+    .linha-do-tempo {
+      border-left: 5px solid #4f772d;
+      padding-left: 18px;
+      margin-top: 15px;
+    }
+
+    .evento {
+      margin-bottom: 18px;
+      background: #f7faf4;
+      padding: 14px;
+      border-radius: 12px;
+    }
+
+    .atividade {
+      background: #eaf4ff;
+      border-left-color: #2f80ed;
+    }
+
+    .atividade ol {
+      margin-left: 25px;
+    }
+
+    .atividade li {
+      margin-bottom: 10px;
+    }
+
+    .resumo-final {
+      background: #31572c;
+      color: white;
+      border-left: 8px solid #f2c94c;
+    }
+
+    .resumo-final h2 {
+      color: #fff8d6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      background: #263238;
+      color: white;
+      margin-top: 30px;
+    }
+
+    .print-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #31572c;
+      color: white;
+      border: none;
+      padding: 14px 18px;
+      border-radius: 999px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    }
+
+    .print-button:hover {
+      background: #4f772d;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      header {
+        padding: 25px 15px;
+      }
+
+      .card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        page-break-inside: avoid;
+      }
+
+      .print-button {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Agricultura, Sedentarização e Primeiras Cidades</h1>
+    <p>Material de estudo de História — 6º ano do Ensino Fundamental</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Uma grande mudança na vida humana</h2>
+      <p>
+        Durante muito tempo, os primeiros grupos humanos viveram como nômades. Isso significa que eles não tinham moradia fixa e precisavam se deslocar constantemente em busca de alimentos, água, abrigo e segurança. Esses grupos sobreviviam principalmente da caça de animais, da pesca e da coleta de frutos, raízes e sementes encontrados na natureza.
+      </p>
+      <p>
+        Por volta de 12 mil anos atrás, ocorreu uma transformação muito importante na história da humanidade: alguns grupos passaram a observar melhor a natureza e perceberam que as sementes podiam germinar, crescer e dar origem a novas plantas. Aos poucos, aprenderam a cultivar vegetais e a domesticar animais. Esse processo marcou o início do Período Neolítico e ficou conhecido como Revolução Agrícola ou Revolução Neolítica.
+      </p>
+      <div class="destaque">
+        A Revolução Neolítica foi importante porque mudou a forma de viver dos seres humanos: eles passaram a produzir o próprio alimento e começaram a se fixar em determinados lugares.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. O surgimento da agricultura</h2>
+      <p>
+        A agricultura não surgiu de uma hora para outra. Ela foi resultado de um longo processo de observação, tentativa e aprendizagem. Ao coletar plantas, sementes e frutos, os seres humanos começaram a perceber o ciclo da natureza: uma semente plantada em solo adequado, com água e luz, poderia se transformar em uma nova planta.
+      </p>
+      <p>
+        Pesquisas indicam que as mulheres tiveram papel muito importante no desenvolvimento da agricultura, pois muitas vezes eram responsáveis pela coleta de vegetais. Por isso, provavelmente observaram com atenção o crescimento das plantas e contribuíram para o início da domesticação de espécies vegetais.
+      </p>
+      <p>
+        A agricultura surgiu em diferentes regiões do planeta, como o Oriente Próximo, a China, o sul do México e outras áreas férteis. Em cada região, eram cultivados produtos próprios daquele ambiente, como trigo, cevada, arroz, milho, mandioca e batata-doce.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. A domesticação de animais</h2>
+      <p>
+        Além de cultivar plantas, os grupos humanos também passaram a domesticar animais. Domesticar significa acostumar determinados animais à convivência com os seres humanos, utilizando-os para diferentes finalidades.
+      </p>
+      <p>
+        O cachorro provavelmente foi um dos primeiros animais domesticados. Ele auxiliava na proteção dos grupos e também nas caçadas. No Período Neolítico, outros animais passaram a ser domesticados, como bois, cabras, porcos, carneiros e galinhas.
+      </p>
+      <p>
+        Esses animais eram importantes porque forneciam alimento, como carne, leite e ovos. Alguns também forneciam lã, couro e pele, usados na produção de roupas e outros objetos. Além disso, certos animais ajudavam no transporte e no trabalho agrícola.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Sedentarização: viver em um lugar fixo</h2>
+      <p>
+        Com a agricultura e a criação de animais, os seres humanos passaram a produzir alimentos em vez de apenas procurar o que a natureza oferecia. Isso permitiu que muitos grupos deixassem de se deslocar constantemente. Eles começaram a viver por mais tempo em um mesmo território, geralmente próximo a rios, lagos ou terras férteis.
+      </p>
+      <p>
+        Esse processo é chamado de sedentarização. A palavra vem da ideia de viver de forma fixa, em oposição ao nomadismo. No nomadismo, os grupos se deslocavam em busca de alimentos. No sedentarismo, passaram a construir moradias, plantar, criar animais e organizar a vida em comunidade.
+      </p>
+      <div class="conceitos">
+        <div class="conceito">
+          <strong>Nomadismo</strong>
+          Modo de vida em que os grupos humanos não têm moradia fixa e se deslocam em busca de alimento e recursos.
+        </div>
+        <div class="conceito">
+          <strong>Sedentarização</strong>
+          Processo em que os grupos passam a viver fixos em um território, cultivando plantas e criando animais.
+        </div>
+        <div class="conceito">
+          <strong>Revolução Agrícola</strong>
+          Transformação causada pelo desenvolvimento da agricultura e da domesticação de animais.
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>5. As primeiras aldeias e moradias</h2>
+      <p>
+        Quando os grupos humanos se fixaram em determinados lugares, começaram a construir moradias mais resistentes. Antes, muitos grupos viviam em cavernas, abrigos naturais ou tendas provisórias. Com a sedentarização, passaram a construir casas usando materiais disponíveis na região, como barro, madeira, pedra, palha e folhas secas.
+      </p>
+      <p>
+        Com várias casas próximas umas das outras, surgiram as primeiras aldeias. Essas aldeias eram comunidades pequenas, onde as pessoas compartilhavam tarefas, espaços e responsabilidades. Com o tempo, algumas aldeias cresceram e deram origem a vilas e, posteriormente, aos primeiros núcleos urbanos.
+      </p>
+      <p>
+        Esses núcleos urbanos eram diferentes das cidades atuais, mas já apresentavam sinais de organização social: casas, áreas de cultivo, criação de animais, armazenamento de alimentos e divisão de tarefas.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Novas técnicas e aumento da produção</h2>
+      <p>
+        A vida sedentária exigiu novas formas de organizar a produção de alimentos. Por isso, os seres humanos desenvolveram técnicas e instrumentos para melhorar o cultivo e a criação de animais.
+      </p>
+      <p>
+        Entre as principais mudanças estavam a criação de ferramentas de pedra polida, como machados, enxadas e foices; a construção de canais de irrigação para levar água até as plantações; a seleção de sementes melhores para o cultivo; e a construção de celeiros para guardar os grãos.
+      </p>
+      <p>
+        A cerâmica também se desenvolveu bastante nesse período. Potes e vasos de barro eram usados para cozinhar, armazenar e transportar alimentos. A produção de tecidos, feita com fibras vegetais e lã de animais, também ganhou importância.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. A produção de excedentes</h2>
+      <p>
+        Com o avanço da agricultura e das técnicas de produção, muitas comunidades passaram a produzir mais alimentos do que consumiam. Essa sobra é chamada de excedente.
+      </p>
+      <p>
+        Os excedentes eram muito importantes. Parte dos alimentos podia ser armazenada para períodos de seca, frio, enchentes ou outras dificuldades. Outra parte podia ser trocada com comunidades vizinhas por objetos, ferramentas, cerâmicas, armas, roupas ou outros alimentos.
+      </p>
+      <div class="destaque">
+        A produção de excedentes favoreceu o armazenamento de alimentos, o crescimento das aldeias, o início das trocas comerciais e a especialização do trabalho.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>8. A divisão do trabalho</h2>
+      <p>
+        Com a produção de excedentes, nem todos precisavam se dedicar diretamente à agricultura ou à criação de animais. Assim, algumas pessoas puderam realizar outras atividades necessárias para a comunidade. Esse processo é chamado de divisão do trabalho.
+      </p>
+      <p>
+        Em uma aldeia neolítica, algumas pessoas cuidavam das plantações, outras criavam animais, algumas fabricavam cerâmicas, outras produziam tecidos, construíam casas, fabricavam ferramentas ou vigiavam o território. Cada função era importante para a sobrevivência e o desenvolvimento do grupo.
+      </p>
+      <p>
+        A divisão do trabalho tornou as sociedades mais complexas. Com o tempo, algumas pessoas passaram a se especializar em determinadas atividades, como artesanato, produção de instrumentos, defesa da comunidade e organização das trocas.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>9. O crescimento das comunidades</h2>
+      <p>
+        A melhoria na alimentação e a maior segurança proporcionada pelas aldeias contribuíram para o crescimento da população. Com mais alimentos disponíveis, as pessoas tinham melhores condições de sobrevivência.
+      </p>
+      <p>
+        Porém, o crescimento das comunidades também trouxe novos desafios. Era preciso organizar o uso da terra, armazenar alimentos, proteger os rebanhos e as colheitas, resolver conflitos e defender a aldeia de possíveis ataques de outros grupos.
+      </p>
+      <p>
+        Por isso, a vida em sociedade foi se tornando cada vez mais organizada. As primeiras aldeias e vilas foram passos importantes para o surgimento das primeiras cidades e das civilizações antigas.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>10. Linha do tempo do processo</h2>
+      <div class="linha-do-tempo">
+        <div class="evento">
+          <strong>1º momento: nomadismo</strong>
+          <p>Os grupos humanos se deslocavam em busca de caça, pesca, frutos, raízes e sementes.</p>
+        </div>
+        <div class="evento">
+          <strong>2º momento: descoberta e desenvolvimento da agricultura</strong>
+          <p>Os seres humanos começaram a cultivar plantas e a domesticar animais.</p>
+        </div>
+        <div class="evento">
+          <strong>3º momento: sedentarização</strong>
+          <p>Os grupos passaram a viver fixos em lugares férteis, especialmente próximos a rios.</p>
+        </div>
+        <div class="evento">
+          <strong>4º momento: formação das aldeias</strong>
+          <p>Foram construídas casas, áreas de cultivo, espaços de criação de animais e locais de armazenamento.</p>
+        </div>
+        <div class="evento">
+          <strong>5º momento: excedentes e divisão do trabalho</strong>
+          <p>A produção aumentou, sobraram alimentos e surgiram novas funções sociais.</p>
+        </div>
+        <div class="evento">
+          <strong>6º momento: vilas e núcleos urbanos</strong>
+          <p>Algumas aldeias cresceram, tornando-se vilas e dando origem aos primeiros núcleos urbanos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card atividade">
+      <h2>Atividades de compreensão</h2>
+      <h3>Em uma folha separada, coloque seu nome e turma</h3>
+      <h3>Copie o título: <strong>ATIVIDADE DE HISTÓRIA</strong></h3>
+      <p><strong>Abaixo, escreva o número da questão e responda</strong></p>
+      <ol>
+        <li>Explique, com suas palavras, o que foi a Revolução Neolítica.</li>
+        <li>Qual é a diferença entre nomadismo e sedentarização?</li>
+        <li>Por que os rios e as terras férteis eram importantes para as primeiras aldeias?</li>
+        <li>Cite três animais domesticados no Período Neolítico.</li>
+        <li>Explique o que são excedentes agrícolas.</li>
+        <li>Como os excedentes contribuíram para o início das trocas comerciais?</li>
+        <li>O que significa divisão do trabalho?</li>
+        <li>Cite três funções que poderiam existir em uma aldeia neolítica.</li>
+        <li>Por que a cerâmica foi importante para os grupos sedentários?</li>
+        <li>Explique como as primeiras aldeias contribuíram para o surgimento das cidades.</li>
+      </ol>
+    </section>
+
+    <section class="card resumo-final">
+      <h2>Resumo final</h2>
+      <p>
+        A agricultura e a domesticação de animais transformaram profundamente a vida humana. Com essas descobertas, muitos grupos deixaram de ser nômades e passaram a viver de forma sedentária. Eles construíram casas, formaram aldeias, desenvolveram novas ferramentas, produziram cerâmica, criaram animais e cultivaram alimentos.
+      </p>
+      <p>
+        Com o aumento da produção, surgiram os excedentes, que permitiram o armazenamento de alimentos e as trocas entre comunidades. Como nem todos precisavam trabalhar na agricultura, ocorreu a divisão do trabalho, tornando a sociedade mais organizada e complexa. Esse processo foi fundamental para o surgimento das primeiras vilas, cidades e civilizações.
+      </p>
+    </section>
+  </main>
+
+  <button class="print-button" onclick="window.print()">Imprimir</button>
+
+  <footer>
+    <p>Material de estudo — História — 6º ano</p>
+  </footer>
+</body>
+</html>
